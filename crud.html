@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demostración CRUD - Artemis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="crud-demo">
+        <h1>Operaciones CRUD</h1>
+        <p class="crud-aviso">Demostración visual: no está conectada a Supabase y no guarda, actualiza ni borra datos.</p>
+
+        <section class="crud-panel" aria-labelledby="formulario-crud-titulo">
+            <h2 id="formulario-crud-titulo">Formulario de productos</h2>
+            <form>
+                <div class="crud-campos">
+                    <label for="producto-id">ID del producto</label>
+                    <input id="producto-id" name="id" type="text" placeholder="Ej. P-001">
+
+                    <label for="producto-nombre">Nombre</label>
+                    <input id="producto-nombre" name="nombre" type="text" placeholder="Nombre del producto">
+
+                    <label for="producto-precio">Precio</label>
+                    <input id="producto-precio" name="precio" type="number" min="0" step="0.01" placeholder="0.00">
+
+                    <label for="producto-cantidad">Cantidad</label>
+                    <input id="producto-cantidad" name="cantidad" type="number" min="0" step="1" placeholder="0">
+                </div>
+                <div class="crud-acciones" aria-label="Operaciones de muestra">
+                    <button type="button" disabled>Insertar</button>
+                    <button type="button" disabled>Actualizar</button>
+                    <button type="button" disabled>Borrar</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="crud-panel" aria-labelledby="tabla-crud-titulo">
+            <h2 id="tabla-crud-titulo">Tabla de productos</h2>
+            <div class="crud-tabla-contenedor">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Nombre</th>
+                            <th scope="col">Precio</th>
+                            <th scope="col">Cantidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4">Vista de muestra: sin datos conectados.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <p class="crud-volver"><a href="index.html">Volver al inicio</a></p>
+    </main>
+</body>
+</html>
