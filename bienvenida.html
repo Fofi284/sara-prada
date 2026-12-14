@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenida - Artemis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="bienvenida" aria-labelledby="bienvenida-titulo">
+        <h1 id="bienvenida-titulo">Bienvenida a Artemis</h1>
+        <p id="bienvenida-mensaje" role="status" aria-live="polite">Verificando tu sesión...</p>
+        <button type="button" id="cerrar-sesion" hidden>Cerrar sesión</button>
+    </section>
+
+    <div id="contenido-protegido" hidden>
+        <header>
+            <h1>Bienvenidos a Artemis</h1>
+        </header>
+
+        <p class="subtitulo">Brilla aún más con nuestros productos</p>
+
+        <main>
+            <img src="WhatsApp Image 2026-12-14 at 1.09.57 PM.jpeg" height="400" width="600" alt="Imagen de Artemis">
+        </main>
+
+        <section class="informacion" aria-label="Conoce Artemis">
+            <div class="botones-informacion">
+                <button type="button" id="fundadora">Nuestra fundadora</button>
+                <button type="button" id="punto-fisico">Nuestro punto físico</button>
+                <button type="button" id="productos">Nuestros productos</button>
+                <button type="button" id="mision">Nuestra misión</button>
+                <button type="button" id="vision">Cómo nos vemos en 5 años</button>
+            </div>
+            <div id="detalle" class="detalle" aria-live="polite">
+                <p>Selecciona un botón para conocer más sobre Artemis.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Contáctame para obtener más conocimiento acerca de nuestro emprendimiento.</p>
+            <p><a href="https://github.com/Fofi284" target="_blank" rel="noopener noreferrer">GitHub: Fofi284</a></p>
+            <p>© 2026 Artemis - Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-client.js"></script>
+    <script src="bienvenida.js"></script>
+</body>
+</html>
